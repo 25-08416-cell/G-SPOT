@@ -1,1 +1,29 @@
-# G-SPOT
+# G SPOT: Guided System for Pregnancy, Obstetric & Tracking
+
+OOP 101 project of Team 2 (Dream Team), BatStateU Alangilan.
+
+## Project structure
+
+- `DATABASE/`  text-file storage written by the Java backend.
+- `backend/`   Java code split by member: `core/`, `logs/`, `server/` (see MEMBERS.md).
+- `docs/`      UML class diagram.
+- `frontend/`  website: `index.html`, `style.css`, `app.js`, plus the standalone `G-SPOT-tracker.html`.
+- `run.bat`    Windows: compiles and starts the server.
+- `run.sh`     Linux / Mac: compiles and starts the server.
+
+## Requirements
+
+JDK 17 or newer and a modern web browser. The tracker loads the Plus Jakarta Sans font from Google Fonts when online.
+
+## How to run
+
+Windows: double-click `run.bat`. Linux/Mac: `chmod +x run.sh` then `./run.sh`.
+Open the address printed in the terminal (usually http://localhost:8080; it moves to 8081, 8082... if the port is busy). Keep the terminal open.
+
+- Main site (cycle and pregnancy tracker design): http://localhost:8080 (`frontend/index.html`, same file as `G-SPOT-tracker.html`; it also opens by double-clicking, no server needed).
+- Java-backed pregnancy site (OOP classes, API, DATABASE files): http://localhost:8080/java.html
+
+## Notes
+
+- Health alerts use simple preset ranges and are not medical advice.
+- The tracker (index.html) stores data in browser `localStorage`. The Java-backed site (java.html) stores data in `DATABASE/` through the Java classes.
