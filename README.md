@@ -272,6 +272,4 @@ We would like to thank:
 
 <div align="center">
 
-*Leading Innovations, Transforming Lives, Building the Nation*
 
-</div>
