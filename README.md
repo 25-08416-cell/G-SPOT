@@ -97,8 +97,6 @@ A custom Input Validation Error is thrown for invalid dates, negative values, em
 
 ## 📐 G SPOT UML Class Diagram
 
-*Prepared by Recinto, Kenjan R.*
-
 ```mermaid
 classDiagram
     direction TB
