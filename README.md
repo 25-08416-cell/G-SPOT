@@ -10,11 +10,11 @@ OOP 101 project of Team 2 (Dream Team), BatStateU Alangilan.
 
 | OOP Concept | How it was demonstrated |
 |---|---|
-| **Encapsulation** | Ang attributes ng `User`, `Mother`, `Pregnancy`, at `LogEntry` (tulad ng weight, blood pressure, at personal details) ay declared `private` at ina-access lang sa pamamagitan ng getters at setters. Hindi direktang mababago ng web pages ang data, dahil ang bawat request ay dumadaan sa mga method na ito. |
-| **Inheritance** | `Mother`, `Doctor`, at `Admin` ay nag-extend sa parent class na `User`. Ginagamit nila ang shared na `login()` at `displayInfo()` at may sarili silang features at dashboard. Ang `SymptomLog`, `WeightLog`, at `KickLog` naman ay nag-extend sa `LogEntry`, kaya pareho silang may `date` at `notes`. Tinatawag ang parent constructor gamit ang `super()`. |
-| **Polymorphism** | Ina-override ng subclasses ang mga method na magkakaiba ang behavior. Ang `getWeeklyTips()` ay nagbibigay ng ibang payo kada trimester, at ang `displayLog()` at `generateReminder()` ay nagpapakita ng ibang content depende kung anong uri ng log o appointment. Ang tamang bersyon ay napipili sa runtime. |
-| **Abstraction** | Ang abstract class na `LogEntry` at `User`, pati ang `Trackable` interface, ay nagde-define ng common behavior nang hindi sinasabi kung paano ito gumagana. Tinatawag lang ng web pages ang mga method na ito at hindi na kailangang malaman ang internal na detalye. |
-| **Exception Handling** | Ang `try-catch` blocks sa server ang humahawak sa invalid dates, negative weight values, empty fields, at non-numeric input. Imbes na mag-crash ang website, may malinaw na error message na lumalabas sa page. |
+| **Encapsulation** | The attributes of `User`, `Mother`, `Pregnancy`, and `LogEntry` (such as weight, blood pressure, and personal details) are declared `private` and accessed only through getters and setters. The web pages cannot change this data directly, because every request goes through these methods. |
+| **Inheritance** | `Mother`, `Doctor`, and `Admin` extend the parent class `User`. They reuse its shared methods (such as `login()` and `displayInfo()`) and add features and dashboards of their own, calling the parent constructor with `super()`. `SymptomLog`, `WeightLog`, and `KickLog` extend `LogEntry`, so all logs share a `date` and `notes`. |
+| **Polymorphism** | Subclasses override the methods that differ by type. `getWeeklyTips()` returns different advice per trimester, and `displayLog()` and `generateReminder()` show different content depending on the type of log or appointment. The correct version runs at runtime. |
+| **Abstraction** | The abstract classes `User` and `LogEntry`, along with the `Trackable` interface, define common behavior without saying how it works. The web pages only call these methods and do not need to know how they work internally. |
+| **Exception Handling** | `try-catch` blocks on the server handle invalid dates, negative weight values, empty form fields, and non-numeric input. Instead of the website crashing, the user sees a clear error message on the page. |
 ## Project structure
 
 - `DATABASE/`  text-file storage written by the Java backend.
