@@ -12,13 +12,12 @@ Guided System for Pregnancy, Obstetric & Tracking is a web-based system designed
 
 <img src="divider.svg" alt="" width="100%">
 
-## 💡 Project Overview
+## 💡 Overview
 
 Many expectant mothers, especially first-time moms, keep track of their pregnancy using notebooks, phone notes, or scattered reminders. Checkup dates, symptoms, weight changes, and baby movements are easily forgotten, and mothers often feel unsure whether what they experience is normal.
 
 **G SPOT** brings everything together in one organized system. It is a Java-based web application, built with Object-Oriented Programming, that helps expectant mothers record symptoms, appointments, and health data, and gives them weekly baby development guidance and reminders.
 
-> 🎯 **Goal:** Help mothers attend prenatal checkups on time, give doctors more accurate information, and notice early warning signs sooner.
 
 <img src="divider.svg" alt="" width="100%">
 
