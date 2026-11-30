@@ -223,23 +223,23 @@ It is usually `http://localhost:8080` and moves to 8081, 8082... if the port is 
 
 <img src="divider.svg" alt="" width="100%">
 
-## 📸 Sample Screenshots
+## 📷 Sample Output
 
 | 🔐 Login | 🏠 Dashboard |
 |:---:|:---:|
-| ![Login](screenshots/login.png) | ![Dashboard](screenshots/dashboard.png) |
+| <img src="screenshots/login.png" alt="Login" width="100%"> | <img src="screenshots/dashboard.png" alt="Dashboard" width="100%"> |
 
 | 📝 Health and Symptom Logger | 🩺 Appointment Manager |
 |:---:|:---:|
-| ![Logger](screenshots/logger.png) | ![Appointments](screenshots/appointments.png) |
+| <img src="screenshots/health_logs.png" alt="Logger" width="100%"> | <img src="screenshots/appointments.png" alt="Appointments" width="100%"> |
 
 | 👶 Weekly Baby Development | 👨‍👩‍👧 Family View |
 |:---:|:---:|
-| ![Weekly Tips](screenshots/weekly-tips.png) | ![Family View](screenshots/family-view.png) |
+| <img src="screenshots/weekly_tips.png" alt="Weekly Tips" width="100%"> | <img src="screenshots/family_view.png" alt="Family View" width="100%"> |
 
 | ⚠️ Clear Error Messages |
 |:---:|
-| ![Errors](screenshots/errors.png) |
+| <img src="screenshots/errors.png" alt="Errors" width="50%"> |
 
 <img src="divider.svg" alt="" width="100%">
 
