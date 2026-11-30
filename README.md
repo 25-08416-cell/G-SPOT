@@ -255,7 +255,8 @@ Thank you for checking out **G SPOT**! We built this with every expectant mother
 **DREAM TEAM** · Team 2 · Section 2106
 ### 🎴 Meet the Hunters
 
-[![Team Members](screenshots/team.gif)](https://25-08416-cell.github.io/G-SPOT/team-members.html)
+<img width="960" height="766" alt="team" src="https://github.com/user-attachments/assets/1e9de75a-b89a-4045-b291-b51d567827b8" />
+
 
 <img src="divider.svg" alt="" width="100%">
 
