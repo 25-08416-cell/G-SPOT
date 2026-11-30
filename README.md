@@ -67,4 +67,4 @@ classDiagram
     LogEntry ..> InvalidInputException
 ```
 
-titi
+
