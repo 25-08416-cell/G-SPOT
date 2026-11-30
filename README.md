@@ -253,13 +253,11 @@ Thank you for checking out **G SPOT**! We built this with every expectant mother
 ## 🧑‍💻 Team Members
 
 **DREAM TEAM** · Team 2 · Section 2106
+### 🎴 Meet the Hunters
 
-| SR-Code | Name | GitHub | Role |
-|---|---|---|---|
-| 25-07882 | De Leon, Yhioan C. | `DE LEON YHIOAN` | Front-End and Website Design |
-| 25-06028 | Balan, John Eugene R. | `BalanJohnEugine` | Core OOP Classes and Pregnancy Features |
-| 25-04071 | Panganiban, Jefferson B. | `PanganibanJefferson` | Logs, Appointments, and Health Alerts |
-| 25-08416 | Recinto, Kenjan R. | `RECINTO, KENJAN` | Backend Integration, Data Storage, Testing, and Documentation |
+[![Team Members](screenshots/team.png)](https://25-08416-cell.github.io/G-SPOT/team-members.html)
+
+👉 [**Tingnan ang buong Team Members page**](https://25-08416-cell.github.io/G-SPOT/team-members.html)
 
 <img src="divider.svg" alt="" width="100%">
 
