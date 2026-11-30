@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="assets/banner.svg" alt="G-SPOT Banner" width="100%">
+</p>
+
+<h1 align="center">🤰 G-SPOT</h1>
 # G SPOT: Guided System for Pregnancy, Obstetric & Tracking
 
 OOP 101 project of Team 2 (Dream Team), BatStateU Alangilan.
