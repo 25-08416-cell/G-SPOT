@@ -225,21 +225,21 @@ It is usually `http://localhost:8080` and moves to 8081, 8082... if the port is 
 
 ## 📷 Sample Output
 
+| 🏡 Landing Page | 📝 Sign Up |
+|:---:|:---:|
+| <img src="screenshots/landing.png" alt="Landing Page" width="100%"> | <img src="screenshots/signup.png" alt="Sign Up" width="100%"> |
+
 | 🔐 Login | 🏠 Dashboard |
 |:---:|:---:|
-| <img src="screenshots/login.png" alt="Login" width="100%"> | <img src="screenshots/dashboard.png" alt="Dashboard" width="100%"> |
+| <img src="screenshots/login%20(2).png" alt="Login" width="100%"> | <img src="screenshots/dashboard%20(2).png" alt="Dashboard" width="100%"> |
 
 | 📝 Health and Symptom Logger | 🩺 Appointment Manager |
 |:---:|:---:|
-| <img src="screenshots/health_logs.png" alt="Logger" width="100%"> | <img src="screenshots/appointments.png" alt="Appointments" width="100%"> |
+| <img src="screenshots/health_logs%20(2).png" alt="Logger" width="100%"> | <img src="screenshots/appointments%20(2).png" alt="Appointments" width="100%"> |
 
-| 👶 Weekly Baby Development | 👨‍👩‍👧 Family View |
-|:---:|:---:|
-| <img src="screenshots/weekly_tips.png" alt="Weekly Tips" width="100%"> | <img src="screenshots/family_view.png" alt="Family View" width="100%"> |
-
-| ⚠️ Clear Error Messages |
+| 👤 My Profile |
 |:---:|
-| <img src="screenshots/errors.png" alt="Errors" width="50%"> |
+| <img src="screenshots/profile.png" alt="My Profile" width="50%"> |
 
 <img src="divider.svg" alt="" width="100%">
 
