@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner-hunter.svg" alt="G SPOT - Guided System for Pregnancy, Obstetric and Tracking" width="100%">
+  <img src="banner%20(1).svg" alt="G SPOT - Guided System for Pregnancy, Obstetric and Tracking" width="100%">
 </p>
 
 ## **Guided System for Pregnancy, Obstetric & Tracking**
