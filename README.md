@@ -4,12 +4,6 @@
 
 <br>
 
-![Java](https://img.shields.io/badge/Java-17%2B-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![OOP](https://img.shields.io/badge/OOP-101-E85D8E?style=for-the-badge)
-
 **Batangas State University · College of Informatics and Computing Sciences**
 OOP 101 – Object-Oriented Programming · Section 2106 · Team 2 (DREAM TEAM)
 
