@@ -18,7 +18,6 @@ Many expectant mothers, especially first-time moms, keep track of their pregnanc
 
 **G SPOT** brings everything together in one organized system. It is a Java-based web application, built with Object-Oriented Programming, that helps expectant mothers record symptoms, appointments, and health data, and gives them weekly baby development guidance and reminders.
 
-
 <img src="divider.svg" alt="" width="100%">
 
  ## ✨ Main Features
