@@ -101,13 +101,101 @@ A custom Input Validation Error is thrown for invalid dates, negative values, em
 | 🪟 | `run.bat` | Windows: compiles and starts the server |
 | 🐧 | `run.sh` | Linux / Mac: compiles and starts the server |
 
-### 🗺️ System Diagram
+## 📐 UML Class Diagram
 
-![G SPOT Architecture Diagram](architecture.png)
+```mermaid
+classDiagram
+    direction TB
 
-*Diagram generated with [GitDiagram](https://gitdiagram.com/25-08416-cell/g-spot). The UML class diagram is in the `docs/` folder.*
+    class User {
+        <<abstract>>
+        -String userId
+        -String name
+        -String password
+        +login() boolean
+        +displayInfo() void
+    }
 
-<img src="divider.svg" alt="" width="100%">
+    class Mother {
+        -int age
+        -Date lmp
+        -Date dueDate
+        -Pregnancy pregnancy
+        +computeDueDate() Date
+        +getCurrentWeek() int
+        +addLog(LogEntry log) void
+    }
+
+    class Pregnancy {
+        -Date startDate
+        -int trimester
+        -ArrayList~LogEntry~ logs
+        -ArrayList~Appointment~ appointments
+        +getTrimester() int
+        +getWeeklyTips() String
+        +viewLogs() void
+    }
+
+    class Appointment {
+        -String type
+        -Date date
+        -String notes
+        +generateReminder() String
+    }
+
+    class LogEntry {
+        <<abstract>>
+        -Date date
+        -String notes
+        +displayLog() void
+        +validate() void
+    }
+
+    class BPLog
+    class WeightLog
+    class KickLog
+    class SymptomLog
+    class WaterLog
+
+    class HealthAlert {
+        +checkHealthAlert() String
+    }
+
+    class Store {
+        +load() void
+        +save() void
+    }
+
+    class Main {
+        +handleRequest() void
+    }
+
+    class InputValidationError {
+        <<exception>>
+    }
+
+    User <|-- Mother : extends
+    Mother "1" *-- "1" Pregnancy : owns
+    Pregnancy "1" *-- "0..*" LogEntry : stores
+    Pregnancy "1" *-- "0..*" Appointment : stores
+
+    LogEntry <|-- BPLog
+    LogEntry <|-- WeightLog
+    LogEntry <|-- KickLog
+    LogEntry <|-- SymptomLog
+    LogEntry <|-- WaterLog
+
+    HealthAlert ..> Pregnancy : checks logs
+    LogEntry ..> InputValidationError : throws
+
+    Main ..> Store : loads and saves
+    Main ..> User : authenticates
+    Main ..> Mother : updates profile
+    Main ..> Pregnancy : routes tracking
+    Main ..> HealthAlert : returns alerts
+    Store ..> Mother : loads and saves
+    Store ..> Pregnancy : recreates logs and appointments
+```
 
 ## 🚀 How to Run the Program
 
