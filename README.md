@@ -1,14 +1,50 @@
-<p align="center">
- <img src="banner.svg" alt="G-SPOT Banner" width="100%">
-</p>
+<div align="center">
 
-<h1 align="center">🤰 G-SPOT</h1>
-# G SPOT: Guided System for Pregnancy, Obstetric & Tracking
+<img src="banner.svg" alt="G SPOT - Guided System for Pregnancy, Obstetric and Tracking" width="100%">
 
-OOP 101 project of Team 2 (Dream Team), BatStateU Alangilan.
-## 🧱 OOP Concepts Demonstrated
+<br>
 
-> The Java backend of G SPOT applies the core OOP concepts below.
+![Java](https://img.shields.io/badge/Java-17%2B-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![OOP](https://img.shields.io/badge/OOP-101-E85D8E?style=for-the-badge)
+
+**Batangas State University · College of Informatics and Computing Sciences**
+OOP 101 – Object-Oriented Programming · Section 2106 · Team 2 (DREAM TEAM)
+
+</div>
+
+<img src="divider.svg" alt="" width="100%">
+
+## 💡 Project Overview
+
+Many expectant mothers, especially first-time moms, keep track of their pregnancy using notebooks, phone notes, or scattered reminders. Checkup dates, symptoms, weight changes, and baby movements are easily forgotten, and mothers often feel unsure whether what they experience is normal.
+
+**G SPOT** brings everything together in one organized system. It is a Java-based web application, built with Object-Oriented Programming, that helps expectant mothers record symptoms, appointments, and health data, and gives them weekly baby development guidance and reminders.
+
+> 🎯 **Goal:** Help mothers attend prenatal checkups on time, give doctors more accurate information, and notice early warning signs sooner.
+
+<img src="divider.svg" alt="" width="100%">
+
+## ✨ Project Features
+
+| | Feature | Description |
+|---|---|---|
+| 👤 | **Registration and Profile** | Create an account with name, age, and last menstrual period (LMP) or due date |
+| 📅 | **Due Date and Week Calculator** | Automatically computes the estimated due date, current week, and trimester |
+| 👶 | **Weekly Baby Development** | Baby size comparison (e.g., "size of a cantaloupe"), milestones, and weekly tips |
+| 📝 | **Symptom and Health Logger** | Logs symptoms, weight, blood pressure, water intake, and baby kicks; view and delete entries |
+| 🩺 | **Appointment Reminders** | Stores prenatal checkups, ultrasounds, and vaccines with dates and notes |
+| 🚨 | **Health Alerts** | Advises users to consult a doctor when logged values fall outside preset ranges |
+| 👨‍👩‍👧 | **Family View** | View-only page where partners and family follow baby updates and appointments |
+| ⚠️ | **Clear Error Messages** | Invalid dates, negative values, and empty fields show a friendly message instead of crashing |
+
+<img src="divider.svg" alt="" width="100%">
+
+## 🧱 OOP Principles Applied
+
+> The Java backend of G SPOT applies the following OOP principles.
 
 ### 🌳 Class Hierarchy
 
@@ -21,16 +57,16 @@ User ──────────── Mother ──owns──▶ Pregnancy �
                                         └──stores──▶ Appointment
 ```
 
-### 📋 Concepts at a Glance
+### 📋 Principles at a Glance
 
-| | OOP Concept | Where it is used |
+| | Principle | Where it is used |
 |---|---|---|
 | 🔒 | **Encapsulation** | `User`, `Mother`, `Pregnancy`, `Appointment`, `LogEntry` |
 | 🧬 | **Inheritance** | `Mother` → `User`; five log types → `LogEntry` |
 | 🎭 | **Polymorphism** | `LogEntry` subclasses, `HealthAlert` |
 | 🎯 | **Abstraction** | `LogEntry`, `Store.java` |
-| 🛡️ | **Exception Handling** | Input Validation Error, `Main.java` |
-| 🧩 | **Composition** | `Mother` → `Pregnancy` → logs and appointments |
+| 🛡️ | **Exception Handling** *(extra)* | Input Validation Error, `Main.java` |
+| 🧩 | **Composition** *(extra)* | `Mother` → `Pregnancy` → logs and appointments |
 
 ### 🔍 Details
 
@@ -52,7 +88,7 @@ A custom Input Validation Error is thrown for invalid dates, negative values, em
 #### 🧩 Composition
 `Mother` owns a `Pregnancy`, and `Pregnancy` stores its `LogEntry` and `Appointment` objects. `HealthAlert` checks these logs to produce alerts.
 
----
+<img src="divider.svg" alt="" width="100%">
 
 ## 📁 Project Structure
 
@@ -65,18 +101,24 @@ A custom Input Validation Error is thrown for invalid dates, negative values, em
 | 🪟 | `run.bat` | Windows: compiles and starts the server |
 | 🐧 | `run.sh` | Linux / Mac: compiles and starts the server |
 
----
+### 🗺️ System Diagram
 
-## 🧰 Requirements
+![G SPOT Architecture Diagram](architecture.png)
+
+*Diagram generated with [GitDiagram](https://gitdiagram.com/25-08416-cell/g-spot). The UML class diagram is in the `docs/` folder.*
+
+<img src="divider.svg" alt="" width="100%">
+
+## 🚀 How to Run the Program
+
+### 🧰 Requirements
 
 - ☕ **JDK 17** or newer
 - 🌐 A modern web browser
 
 > 💡 The tracker loads the Plus Jakarta Sans font from Google Fonts when online.
 
----
-
-## 🚀 How to Run
+### ▶️ Steps
 
 **Step 1: Start the server**
 
@@ -95,48 +137,59 @@ It is usually `http://localhost:8080` and moves to 8081, 8082... if the port is 
 | 🌸 **Main site** (cycle and pregnancy tracker design) | [http://localhost:8080](http://localhost:8080) | `frontend/index.html`, same file as `G-SPOT-tracker.html`. It also opens by double-clicking, no server needed. |
 | ☕ **Java-backed pregnancy site** (OOP classes, API, DATABASE files) | [http://localhost:8080/java.html](http://localhost:8080/java.html) | Requires the server to be running. |
 
-## Notes
+<img src="divider.svg" alt="" width="100%">
 
-- Health alerts use simple preset ranges and are not medical advice.
-- The tracker (index.html) stores data in browser `localStorage`. The Java-backed site (java.html) stores data in `DATABASE/` through the Java classes.
+## 📸 Sample Screenshots
 
-- # G SPOT UML Class Diagram (Recinto, Kenjan R.)
+| 🔐 Login | 🏠 Dashboard |
+|:---:|:---:|
+| ![Login](screenshots/login.png) | ![Dashboard](screenshots/dashboard.png) |
 
-```mermaid
-classDiagram
-    class User { <<abstract>> -userId -name -password +login() +displayInfo() +role()* }
-    class Mother { -age -pregnancy +setAge() +role() }
-    class Doctor { +role() }
-    class Admin { +role() }
-    class Pregnancy { -lmp -logs -appts +computeDueDate() +getCurrentWeek() +getTrimester() +getWeeklyTips() +checkHealthAlert() +addLog() +viewLogs() }
-    class Trackable { <<interface>> +displayLog() +alert() }
-    class LogEntry { <<abstract>> -id -date -notes -value +type()* +displayLog() +alert() +create() }
-    class SymptomLog
-    class WeightLog
-    class BPLog
-    class WaterLog
-    class KickLog
-    class Appointment { -type -date -time -note +generateReminder() }
-    class HealthAlert { +check() }
-    class InvalidInputException
-    class Store { +save() +load() +hash() }
-    class Main { +main() +route() }
-    User <|-- Mother
-    User <|-- Doctor
-    User <|-- Admin
-    Mother "1" *-- "1" Pregnancy
-    Pregnancy "1" o-- "*" LogEntry
-    Pregnancy "1" o-- "*" Appointment
-    Trackable <|.. LogEntry
-    LogEntry <|-- SymptomLog
-    LogEntry <|-- WeightLog
-    LogEntry <|-- BPLog
-    LogEntry <|-- WaterLog
-    LogEntry <|-- KickLog
-    Pregnancy ..> HealthAlert
-    Main ..> Store
-    Store ..> Mother
-    LogEntry ..> InvalidInputException
-```
+| 📝 Health and Symptom Logger | 🩺 Appointment Manager |
+|:---:|:---:|
+| ![Logger](screenshots/logger.png) | ![Appointments](screenshots/appointments.png) |
 
+| 👶 Weekly Baby Development | 👨‍👩‍👧 Family View |
+|:---:|:---:|
+| ![Weekly Tips](screenshots/weekly-tips.png) | ![Family View](screenshots/family-view.png) |
 
+| ⚠️ Clear Error Messages |
+|:---:|
+| ![Errors](screenshots/errors.png) |
+
+<img src="divider.svg" alt="" width="100%">
+
+## 💖 Thank You
+
+Thank you for checking out **G SPOT**! We built this with every expectant mother in mind, because no mom should have to keep track of her pregnancy alone. We hope this project makes the journey a little calmer, a little more organized, and a lot more joyful. 🤍
+
+> ⚕️ **Disclaimer:** G SPOT provides general information only and does not replace medical advice or diagnosis. Always consult a licensed doctor for medical concerns.
+
+<img src="divider.svg" alt="" width="100%">
+
+## 🧑‍💻 Team Members
+
+**DREAM TEAM** · Team 2 · Section 2106
+
+| SR-Code | Name | GitHub | Role |
+|---|---|---|---|
+| 25-07882 | De Leon, Yhioan C. | `DE LEON YHIOAN` | Front-End and Website Design |
+| 25-06028 | Balan, John Eugene R. | `BalanJohnEugine` | Core OOP Classes and Pregnancy Features |
+| 25-04071 | Panganiban, Jefferson B. | `PanganibanJefferson` | Logs, Appointments, and Health Alerts |
+| 25-08416 | Recinto, Kenjan R. | `RECINTO, KENJAN` | Backend Integration, Data Storage, Testing, and Documentation |
+
+<img src="divider.svg" alt="" width="100%">
+
+## 🙏 Acknowledgment
+
+We would like to thank:
+
+- **Ms. Fatima Marie P. Agdon, MSCS**, our OOP 101 instructor, for her guidance and support throughout this project.
+- **Batangas State University – College of Informatics and Computing Sciences**, for giving us the opportunity to learn and build.
+- **Our families and friends**, for their patience and encouragement.
+
+<div align="center">
+
+*Leading Innovations, Transforming Lives, Building the Nation*
+
+</div>
