@@ -20,7 +20,7 @@ Many expectant mothers, especially first-time moms, keep track of their pregnanc
 
 <img src="divider.svg" alt="" width="100%">
 
- ## ✨ Main Features
+ ## ✨ Project Features
 
 | Feature | Description |
 |---|---|
