@@ -95,7 +95,9 @@ A custom Input Validation Error is thrown for invalid dates, negative values, em
 | 🪟 | `run.bat` | Windows: compiles and starts the server |
 | 🐧 | `run.sh` | Linux / Mac: compiles and starts the server |
 
-## 📐 UML Class Diagram
+## 📐 G SPOT UML Class Diagram
+
+*Prepared by Recinto, Kenjan R.*
 
 ```mermaid
 classDiagram
@@ -103,94 +105,97 @@ classDiagram
 
     class User {
         <<abstract>>
-        -String userId
-        -String name
-        -String password
-        +login() boolean
-        +displayInfo() void
+        -userId
+        -name
+        -password
+        +login()
+        +displayInfo()
+        +role()*
     }
-
     class Mother {
-        -int age
-        -Date lmp
-        -Date dueDate
-        -Pregnancy pregnancy
-        +computeDueDate() Date
-        +getCurrentWeek() int
-        +addLog(LogEntry log) void
+        -age
+        -pregnancy
+        +setAge()
+        +role()
     }
-
+    class Doctor {
+        +role()
+    }
+    class Admin {
+        +role()
+    }
     class Pregnancy {
-        -Date startDate
-        -int trimester
-        -ArrayList~LogEntry~ logs
-        -ArrayList~Appointment~ appointments
-        +getTrimester() int
-        +getWeeklyTips() String
-        +viewLogs() void
+        -lmp
+        -logs
+        -appts
+        +computeDueDate()
+        +getCurrentWeek()
+        +getTrimester()
+        +getWeeklyTips()
+        +checkHealthAlert()
+        +addLog()
+        +viewLogs()
     }
-
-    class Appointment {
-        -String type
-        -Date date
-        -String notes
-        +generateReminder() String
+    class Trackable {
+        <<interface>>
+        +displayLog()
+        +alert()
     }
-
     class LogEntry {
         <<abstract>>
-        -Date date
-        -String notes
-        +displayLog() void
-        +validate() void
+        -id
+        -date
+        -notes
+        -value
+        +type()*
+        +displayLog()
+        +alert()
+        +create()
     }
-
-    class BPLog
-    class WeightLog
-    class KickLog
     class SymptomLog
+    class WeightLog
+    class BPLog
     class WaterLog
-
+    class KickLog
+    class Appointment {
+        -type
+        -date
+        -time
+        -note
+        +generateReminder()
+    }
     class HealthAlert {
-        +checkHealthAlert() String
+        +check()
     }
-
+    class InvalidInputException
     class Store {
-        +load() void
-        +save() void
+        +save()
+        +load()
+        +hash()
     }
-
     class Main {
-        +handleRequest() void
+        +main()
+        +route()
     }
 
-    class InputValidationError {
-        <<exception>>
-    }
-
-    User <|-- Mother : extends
-    Mother "1" *-- "1" Pregnancy : owns
-    Pregnancy "1" *-- "0..*" LogEntry : stores
-    Pregnancy "1" *-- "0..*" Appointment : stores
-
-    LogEntry <|-- BPLog
-    LogEntry <|-- WeightLog
-    LogEntry <|-- KickLog
+    User <|-- Mother
+    User <|-- Doctor
+    User <|-- Admin
+    Mother "1" *-- "1" Pregnancy
+    Pregnancy "1" o-- "*" LogEntry
+    Pregnancy "1" o-- "*" Appointment
+    Trackable <|.. LogEntry
     LogEntry <|-- SymptomLog
+    LogEntry <|-- WeightLog
+    LogEntry <|-- BPLog
     LogEntry <|-- WaterLog
-
-    HealthAlert ..> Pregnancy : checks logs
-    LogEntry ..> InputValidationError : throws
-
-    Main ..> Store : loads and saves
-    Main ..> User : authenticates
-    Main ..> Mother : updates profile
-    Main ..> Pregnancy : routes tracking
-    Main ..> HealthAlert : returns alerts
-    Store ..> Mother : loads and saves
-    Store ..> Pregnancy : recreates logs and appointments
+    LogEntry <|-- KickLog
+    Pregnancy ..> HealthAlert
+    Main ..> Store
+    Store ..> Mother
+    LogEntry ..> InvalidInputException
 ```
-
+   
 ## 🚀 How to Run the Program
 
 ### 🧰 Requirements
