@@ -37,7 +37,6 @@ Many expectant mothers, especially first-time moms, keep track of their pregnanc
 
 ## 🧱 OOP Principles Applied
 
-> The Java backend of G SPOT applies the following OOP principles.
 
 ### 🌳 Class Hierarchy
 
