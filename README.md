@@ -4,7 +4,6 @@
 
 <br>
 
-**Batangas State University · College of Informatics and Computing Sciences**
 OOP 101 – Object-Oriented Programming · Section 2106 · Team 2 (DREAM TEAM)
 
 </div>
