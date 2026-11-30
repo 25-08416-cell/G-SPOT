@@ -20,19 +20,18 @@ Many expectant mothers, especially first-time moms, keep track of their pregnanc
 
 
 <img src="divider.svg" alt="" width="100%">
+ ## ✨ Main Features
 
-## ✨ Project Features
-
-| | Feature | Description |
-|---|---|---|
-| 👤 | **Registration and Profile** | Create an account with name, age, and last menstrual period (LMP) or due date |
-| 📅 | **Due Date and Week Calculator** | Automatically computes the estimated due date, current week, and trimester |
-| 👶 | **Weekly Baby Development** | Baby size comparison (e.g., "size of a cantaloupe"), milestones, and weekly tips |
-| 📝 | **Symptom and Health Logger** | Logs symptoms, weight, blood pressure, water intake, and baby kicks; view and delete entries |
-| 🩺 | **Appointment Reminders** | Stores prenatal checkups, ultrasounds, and vaccines with dates and notes |
-| 🚨 | **Health Alerts** | Advises users to consult a doctor when logged values fall outside preset ranges |
-| 👨‍👩‍👧 | **Family View** | View-only page where partners and family follow baby updates and appointments |
-| ⚠️ | **Clear Error Messages** | Invalid dates, negative values, and empty fields show a friendly message instead of crashing |
+| Feature | Description |
+|---|---|
+| **Registration and Profile** | Users create an account by choosing their role (tracking my cycle, expecting, or partner or family) and entering their name, username, password, and last menstrual period (LMP) or due date. This profile becomes the basis for every personalized date, weekly update, and record in the system. |
+| **Due Date and Week Calculator** | Once the LMP is entered, the system automatically computes the estimated due date, the current week of pregnancy, the trimester, and the number of days to go. The results appear on the dashboard and profile, so mothers no longer have to count the weeks by hand. |
+| **Weekly Baby Development** | Shows how the baby is developing in the current week, including a size comparison such as a cantaloupe, key milestones, and practical tips for the mother. The content changes as the pregnancy moves from one trimester to the next, so mothers know what to expect. |
+| **Symptom and Health Logger** | Lets mothers record symptoms, weight, blood pressure, water intake, and baby kicks, each saved with a date and notes. Saved logs can be filtered by type, viewed in one list, and deleted when needed, giving doctors more accurate information during checkups. |
+| **Appointment Reminders** | Keeps prenatal checkups, ultrasounds, and vaccines together with their dates, times, and notes in one organized list. Reminders for upcoming appointments help mothers attend their checkups on time instead of relying on notebooks or scattered phone notes. |
+| **Health Alerts** | Compares logged values such as weight and blood pressure against preset ranges. When a value looks unusual, the system advises the user to consult a doctor so that early warning signs are noticed sooner. These alerts are general guides and do not replace medical advice. |
+| **Family View** | Partners and family members sign up as Partner or family and enter the mother's username to follow along. They can see the current week, the baby's size, and upcoming appointments on a view-only page, and they cannot add, edit, or delete any records. |
+| **Input Validation** | The Java backend uses try-catch exception handling to catch invalid dates, negative weight values, empty form fields, and non-numeric input. Instead of crashing, the website shows a clear and easy-to-understand error message right on the page. |
 
 <img src="divider.svg" alt="" width="100%">
 
