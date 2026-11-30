@@ -6,35 +6,94 @@
 # G SPOT: Guided System for Pregnancy, Obstetric & Tracking
 
 OOP 101 project of Team 2 (Dream Team), BatStateU Alangilan.
-## OOP Concepts Demonstrated
+## 🧱 OOP Concepts Demonstrated
 
-| OOP Concept | How it was demonstrated |
+> The Java backend of G SPOT applies the core OOP concepts below.
+
+### 🌳 Class Hierarchy
+
+```
+User ──────────── Mother ──owns──▶ Pregnancy ──stores──▶ LogEntry ─┬─ BPLog
+                                        │                          ├─ WeightLog
+                                        │                          ├─ KickLog
+                                        │                          ├─ SymptomLog
+                                        │                          └─ WaterLog
+                                        └──stores──▶ Appointment
+```
+
+### 📋 Concepts at a Glance
+
+| | OOP Concept | Where it is used |
+|---|---|---|
+| 🔒 | **Encapsulation** | `User`, `Mother`, `Pregnancy`, `Appointment`, `LogEntry` |
+| 🧬 | **Inheritance** | `Mother` → `User`; five log types → `LogEntry` |
+| 🎭 | **Polymorphism** | `LogEntry` subclasses, `HealthAlert` |
+| 🎯 | **Abstraction** | `LogEntry`, `Store.java` |
+| 🛡️ | **Exception Handling** | Input Validation Error, `Main.java` |
+| 🧩 | **Composition** | `Mother` → `Pregnancy` → logs and appointments |
+
+### 🔍 Details
+
+#### 🔒 Encapsulation
+The attributes of `User`, `Mother`, `Pregnancy`, `Appointment`, and `LogEntry` are declared `private` and accessed only through getters and setters. `Main.java` (the HTTP API) never touches the data directly, and `User` stores only hashed passwords, so raw credentials are never exposed.
+
+#### 🧬 Inheritance
+`Mother` extends the parent class `User` and reuses its shared account and login features, calling the parent constructor with `super()`. `BPLog`, `WeightLog`, `KickLog`, `SymptomLog`, and `WaterLog` all extend `LogEntry`, so every log shares the same base attributes and methods and adds its own fields.
+
+#### 🎭 Polymorphism
+Each `LogEntry` subclass overrides the methods that differ by log type (such as `displayLog()` and `validate()`). A `LogEntry` reference can hold any of the five log types, and the correct version runs at runtime, so `Pregnancy` and `HealthAlert` can process all logs the same way.
+
+#### 🎯 Abstraction
+`LogEntry` defines what every log must do without saying how each type does it. `Store.java` hides how data is saved, so `Main.java` simply calls load and save without knowing the storage details.
+
+#### 🛡️ Exception Handling
+A custom Input Validation Error is thrown for invalid dates, negative values, empty fields, and non-numeric input. `Main.java` catches it and returns a clear error message to the page instead of crashing.
+
+#### 🧩 Composition
+`Mother` owns a `Pregnancy`, and `Pregnancy` stores its `LogEntry` and `Appointment` objects. `HealthAlert` checks these logs to produce alerts.
+
+---
+
+## 📁 Project Structure
+
+| | Path | Description |
+|---|---|---|
+| 🗄️ | `DATABASE/` | Text-file storage written by the Java backend |
+| ☕ | `backend/` | Java code split by member: `core/`, `logs/`, `server/` (see `MEMBERS.md`) |
+| 📐 | `docs/` | UML class diagram |
+| 🎨 | `frontend/` | Website: `index.html`, `style.css`, `app.js`, plus the standalone `G-SPOT-tracker.html` |
+| 🪟 | `run.bat` | Windows: compiles and starts the server |
+| 🐧 | `run.sh` | Linux / Mac: compiles and starts the server |
+
+---
+
+## 🧰 Requirements
+
+- ☕ **JDK 17** or newer
+- 🌐 A modern web browser
+
+> 💡 The tracker loads the Plus Jakarta Sans font from Google Fonts when online.
+
+---
+
+## 🚀 How to Run
+
+**Step 1: Start the server**
+
+| Platform | Command |
 |---|---|
-| **Encapsulation** | The attributes of `User`, `Mother`, `Pregnancy`, and `LogEntry` (such as weight, blood pressure, and personal details) are declared `private` and accessed only through getters and setters. The web pages cannot change this data directly, because every request goes through these methods. |
-| **Inheritance** | `Mother`, `Doctor`, and `Admin` extend the parent class `User`. They reuse its shared methods (such as `login()` and `displayInfo()`) and add features and dashboards of their own, calling the parent constructor with `super()`. `SymptomLog`, `WeightLog`, and `KickLog` extend `LogEntry`, so all logs share a `date` and `notes`. |
-| **Polymorphism** | Subclasses override the methods that differ by type. `getWeeklyTips()` returns different advice per trimester, and `displayLog()` and `generateReminder()` show different content depending on the type of log or appointment. The correct version runs at runtime. |
-| **Abstraction** | The abstract classes `User` and `LogEntry`, along with the `Trackable` interface, define common behavior without saying how it works. The web pages only call these methods and do not need to know how they work internally. |
-| **Exception Handling** | `try-catch` blocks on the server handle invalid dates, negative weight values, empty form fields, and non-numeric input. Instead of the website crashing, the user sees a clear error message on the page. |
-## Project structure
+| 🪟 Windows | Double-click `run.bat` |
+| 🐧 Linux / 🍎 Mac | `chmod +x run.sh` then `./run.sh` |
 
-- `DATABASE/`  text-file storage written by the Java backend.
-- `backend/`   Java code split by member: `core/`, `logs/`, `server/` (see MEMBERS.md).
-- `docs/`      UML class diagram.
-- `frontend/`  website: `index.html`, `style.css`, `app.js`, plus the standalone `G-SPOT-tracker.html`.
-- `run.bat`    Windows: compiles and starts the server.
-- `run.sh`     Linux / Mac: compiles and starts the server.
+**Step 2: Open the address printed in the terminal.**
+It is usually `http://localhost:8080` and moves to 8081, 8082... if the port is busy. Keep the terminal open.
 
-## Requirements
+**Step 3: Choose a site**
 
-JDK 17 or newer and a modern web browser. The tracker loads the Plus Jakarta Sans font from Google Fonts when online.
-
-## How to run
-
-Windows: double-click `run.bat`. Linux/Mac: `chmod +x run.sh` then `./run.sh`.
-Open the address printed in the terminal (usually http://localhost:8080; it moves to 8081, 8082... if the port is busy). Keep the terminal open.
-
-- Main site (cycle and pregnancy tracker design): http://localhost:8080 (`frontend/index.html`, same file as `G-SPOT-tracker.html`; it also opens by double-clicking, no server needed).
-- Java-backed pregnancy site (OOP classes, API, DATABASE files): http://localhost:8080/java.html
+| Site | Address | Notes |
+|---|---|---|
+| 🌸 **Main site** (cycle and pregnancy tracker design) | [http://localhost:8080](http://localhost:8080) | `frontend/index.html`, same file as `G-SPOT-tracker.html`. It also opens by double-clicking, no server needed. |
+| ☕ **Java-backed pregnancy site** (OOP classes, API, DATABASE files) | [http://localhost:8080/java.html](http://localhost:8080/java.html) | Requires the server to be running. |
 
 ## Notes
 
