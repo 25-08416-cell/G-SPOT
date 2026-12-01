@@ -1,6 +1,9 @@
 <p align="center">
   <img src="banner%20(1).svg" alt="G SPOT - Guided System for Pregnancy, Obstetric and Tracking" width="100%">
 </p>
+## OOP Concepts
+
+Encapsulation, inheritance, polymorphism, abstraction, exception handling and data handling are explained with code from this project in [OOP-Concepts.md](OOP-Concepts.md).
 
 ## **Guided System for Pregnancy, Obstetric & Tracking**
 
