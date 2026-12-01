@@ -174,14 +174,49 @@ abstract class LogEntry implements Trackable {
 
 ## 📁 Project Structure
 
-| | Path | Description |
-|---|---|---|
-| 🗄️ | `DATABASE/` | Text-file storage written by the Java backend |
-| ☕ | `backend/` | Java code split by member: `core/`, `logs/`, `server/` (see `MEMBERS.md`) |
-| 📐 | `docs/` | UML class diagram |
-| 🎨 | `frontend/` | Website: `index.html`, `style.css`, `app.js`, plus the standalone `G-SPOT-tracker.html` |
-| 🪟 | `run.bat` | Windows: compiles and starts the server |
-| 🐧 | `run.sh` | Linux / Mac: compiles and starts the server |
+G-SPOT/
+├── DATABASE/
+│   ├── README.md
+│   ├── users.txt              (created when the app runs)
+│   ├── logs.txt               (created when the app runs)
+│   └── appts.txt              (created when the app runs)
+├── backend/
+│   ├── README.md
+│   ├── core/
+│   │   ├── User.java          (abstract parent class)
+│   │   ├── Mother.java
+│   │   ├── Doctor.java
+│   │   ├── Admin.java
+│   │   └── Pregnancy.java
+│   ├── logs/
+│   │   ├── Trackable.java     (interface)
+│   │   ├── LogEntry.java      (abstract parent class)
+│   │   ├── SymptomLog.java
+│   │   ├── WeightLog.java
+│   │   ├── BPLog.java
+│   │   ├── WaterLog.java
+│   │   ├── KickLog.java
+│   │   ├── Appointment.java
+│   │   ├── HealthAlert.java
+│   │   └── InvalidInputException.java
+│   └── server/
+│       ├── Main.java          (web server, sessions, API)
+│       └── Store.java         (file storage, password hashing)
+├── frontend/
+│   ├── index.html             (tracker: cycle and pregnancy design)
+│   ├── G-SPOT-tracker.html
+│   ├── java.html              (website connected to the Java backend)
+│   ├── app.js
+│   └── style.css
+├── screenshots/
+├── banner (1).svg
+├── divider.svg
+├── team.gif
+├── OOP-Concepts.md
+├── UML-class-diagram.md
+├── README.md
+├── run.bat
+└── run.sh
 
 ## 📐 G SPOT UML Class Diagram
 
