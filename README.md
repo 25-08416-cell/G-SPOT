@@ -170,41 +170,6 @@ abstract class LogEntry implements Trackable {
 }
 ```
 
-#### 🛡️ Exception Handling
-
-- `InvalidInputException` is a custom exception thrown for invalid dates, negative weight, empty fields and non-numeric input.
-- `Main.java` catches it and sends a clear error message to the web page instead of crashing.
-
-Example (`backend/logs/WeightLog.java`):
-
-```java
-static String chk(String v) {
-    double x = num(v, "Weight");
-    if (x <= 0) throw new InvalidInputException("Weight cannot be negative.");
-    if (x > 300) throw new InvalidInputException("Weight looks too large.");
-    return "" + x;
-}
-```
-
-Example (`backend/server/Main.java`):
-
-```java
-try { synchronized (Store.class) { out = route(x, path, q); } }
-catch (InvalidInputException e) { code = 400; out = "{\"error\":" + q(e.getMessage()) + "}"; }
-catch (Exception e) { code = 500; out = "{\"error\":\"Something went wrong.\"}"; }
-```
-
-#### 🧩 Composition
-
-- `Mother` owns a `Pregnancy`, and `Pregnancy` stores its `LogEntry` and `Appointment` objects in `ArrayList`s.
-- `HealthAlert` checks these logs to produce alerts.
-
-Example (`backend/core/Pregnancy.java`):
-
-```java
-private final List<LogEntry> logs = new ArrayList<>();
-private final List<Appointment> appts = new ArrayList<>();
-```
 <img src="divider.svg" alt="" width="100%">
 
 ## 📁 Project Structure
