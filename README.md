@@ -174,6 +174,7 @@ abstract class LogEntry implements Trackable {
 
 ## 📁 Project Structure
 
+```
 G-SPOT/
 ├── DATABASE/
 │   ├── README.md
@@ -217,6 +218,7 @@ G-SPOT/
 ├── README.md
 ├── run.bat
 └── run.sh
+```
 
 ## 📐 G SPOT UML Class Diagram
 
